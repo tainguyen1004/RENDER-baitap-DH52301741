@@ -1,0 +1,571 @@
+/* --- HEADER --- */
+.main-header {
+    width: 100%;
+    padding: 20px 0;
+    background: var(--white);
+    border-bottom: 1px solid #f2f2f2;
+}
+
+.header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 70px;
+    width: auto;
+}
+
+.nav-list {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-link {
+    font-weight: 700;
+    color: var(--text-gray);
+    font-size: 16px;
+}
+
+.nav-link.active, .nav-link:hover {
+    color: var(--primary-green);
+}
+
+.dropdown {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.arrow-icon { width: 12px; }
+
+/* Ô tìm kiếm */
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #e7e7e7; 
+    border: 1px solid #000000; 
+    border-radius: 12px; 
+    padding: 8px 15px;
+    width: 280px;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+    color: #000;
+}
+
+.search-icon {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.search-icon:active {
+    transform: scale(0.8); 
+    filter: brightness(0.5); 
+}
+.search-box:focus-within {
+    background: #ffffff;
+    box-shadow: 0 0 5px rgba(30, 194, 104, 0.5); 
+}
+
+
+
+
+
+
+
+
+
+
+/* --- HERO SECTION  --- */
+
+.box {
+    width: 100%;
+    min-height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    overflow: hidden;
+    padding: 40px 0;
+}
+.box .group {
+    width: 100%;
+    max-width: 1320px; 
+    height: 556px;
+    background-color: #1EC268; 
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 80px;
+    position: relative;
+    
+}
+
+
+.box .div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 2;
+}
+
+
+.box .frame {
+    display: flex;
+    width: fit-content;
+    padding: 16px 45px;
+    background-color: #ddc843;
+    border-radius: 100px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.box .mua-ngay {
+    font-family: "Poppins", Helvetica, sans-serif;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 32px; 
+    text-transform: uppercase;
+}
+
+.box .frame:hover {
+    transform: scale(1.05);
+    background-color: #f1da4d;
+}
+
+/* Chữ ADIDAI */
+.box .text-wrapper {
+    font-family: "Roboto", Helvetica, sans-serif;
+    font-weight: 900;
+    color: #ffffff;
+    font-size: 100px;
+    line-height: 0.9;
+    margin: 10px 0;
+}
+
+/* Slogan */
+.box .slogan {
+    font-family: "Roboto", Helvetica, sans-serif;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 24px;
+    white-space: nowrap;
+}
+
+/* Khối hình ảnh bên phải */
+.box .group-2 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box .anhsanpham {
+    width: 550px; 
+    height: auto;
+    z-index: 2;
+    transform: rotate(-10deg); 
+    filter: drop-shadow(0 20px 30px rgba(0,0,0,0.2));
+    transition: transform 0.5s ease;
+}
+.box .group:hover .anhsanpham {
+    transform: rotate(-20deg) scale(1.05); 
+}
+
+/* Hiệu ứng bóng đổ dưới chân giày */
+.box .ellipse {
+    width: 400px;
+    height: 25px;
+    background: radial-gradient(50% 50% at 50% 50%, rgba(24, 25, 24, 0.4) 0%, rgba(24, 25, 24, 0) 100%);
+    border-radius: 50%;
+    filter: blur(10px);
+    margin-top: -30px; 
+    z-index: 1;
+}
+.box .group:hover .ellipse {
+    transform: scaleX(1.1);
+}
+
+
+
+
+
+
+
+
+
+
+/* --- PHẦN SẢN PHẨM NỔI BẬT --- */
+.featured {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.featured__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.featured__title {
+    font-size: 40px;
+    font-weight: 900;
+}
+
+/* Nút Khám Phá Thêm */
+.featured__btn-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 25px;
+    border: 2px solid #1c1717;
+    border-radius: 50px;
+    text-decoration: none;
+    color: #1c1717;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.featured__btn-more:hover {
+    background-color: #1c1717;
+    color: #fff;
+}
+
+.btn-icon {
+    width: 20px;
+    transition: 0.3s;
+}
+
+.featured__btn-more:hover .btn-icon {
+    filter: invert(1);
+    transform: translateX(5px);
+}
+
+/* LƯỚI GRID 3 CỘT */
+.featured__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* THẺ SẢN PHẨM */
+.featured__card {
+    background-color: #eeeded;
+    border-radius: 24px;
+    padding: 30px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.featured__card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* --- HIỆU ỨNG TRÁI TIM CHECKBOX --- */
+.card__wishlist {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    z-index: 10;
+}
+
+.heart-checkbox {
+    display: none; /* Ẩn checkbox gốc */
+}
+
+.heart-label {
+    cursor: pointer;
+    display: block;
+}
+
+.heart-icon {
+    width: 24px;
+    height: auto;
+    filter: grayscale(100%) opacity(0.5); /* Mặc định xám mờ */
+    transition: all 0.2s ease;
+}
+
+/* KHI RÊ CHUỘT VÀO: Thành màu đen */
+.heart-label:hover .heart-icon {
+    filter: grayscale(100%) brightness(0) opacity(1);
+    transform: scale(1.1);
+}
+
+/* KHI ĐÃ NHẤN (CHECKED): Thành màu đỏ */
+.heart-checkbox:checked + .heart-label .heart-icon {
+    filter: invert(15%) sepia(95%) saturate(6932%) hue-rotate(358deg) brightness(95%) contrast(112%);
+    opacity: 1;
+}
+
+/* HÌNH ẢNH GIÀY */
+.card__img-box {
+    width: 100%;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.card__img {
+    max-width: 90%;
+    transition: 0.5s ease;
+}
+
+.featured__card:hover .card__img {
+    transform: scale(1.1) rotate(-8deg);
+}
+
+/* CHỮ & FOOTER */
+.card__name { font-size: 22px; font-weight: 700; margin-bottom: 5px; }
+.card__color { font-size: 14px; color: #5f5757; margin-bottom: 20px; }
+
+.card__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.card__price { font-size: 22px; font-weight: 900; }
+
+.card__star-icon { width: 18px; }
+
+.card__btn-cart {
+    background-color: #d1d1d1;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card__btn-cart:hover { background-color: #1c1717; }
+
+.cart-icon { width: 22px; filter: brightness(0); }
+.card__btn-cart:hover .cart-icon { filter: invert(1); }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ======================================= */
+/* --- SECTION PROMO (BANNER KHUYẾN MÃI) --- */
+/* ======================================= */
+
+.promo {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+/* KHUNG BANNER TÍM HỒNG - KỸ THUẬT CLIP-PATH */
+.promo__banner {
+    background-color: #d100b1; /* Mã màu tím hồng chuẩn hình */
+    border-radius: 40px; /* Bo góc lớn để khớp với clip-path */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 100px; /* Padding lớn để tạo không gian thoáng */
+    position: relative;
+    overflow: hidden; /* Giữ nội dung trong thẻ */
+    
+    /* KỸ THUẬT CỐT LÕI: Tạo hình cắt nghiêng */
+    /* Polygon(TopLeft-X Y, TopRight-X Y, BottomRight-X Y, BottomLeft-X Y) */
+    clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 85%); 
+    
+    /* Hiệu ứng bóng đổ nhẹ cho banner nổi bật */
+    box-shadow: 0 20px 50px rgba(209, 0, 177, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.promo__banner:hover {
+    transform: translateY(-5px) scale(1.02); /* Nhảy nhẹ lên khi hover */
+}
+
+/* 1. HÌNH ẢNH SẢN PHẨM  */
+.promo__img-box {
+    flex: 0 0 45%; /* Chiếm 45% độ rộng */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.promo__img {
+    max-width: 100%;
+    height: auto;
+    filter: drop-shadow(0 15px 30px rgba(0,0,0,0.2)); /* Đổ bóng chuyên nghiệp */
+    transition: 0.5s ease;
+}
+
+/* Giày xoay nhẹ khi hover banner */
+.promo__banner:hover .promo__img {
+    transform: rotate(-10deg) scale(1.1);
+}
+
+/* 2. KHỐI NỘI DUNG VĂN BẢN & NÚT */
+.promo__content {
+    flex: 0 0 50%; /* Chiếm 50% độ rộng */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Căn lề trái */
+    gap: 15px; /* Khoảng cách giữa các dòng chữ */
+}
+
+.promo__subtitle {
+    color: #ff8a00; /* Màu cam rực rỡ chuẩn hình */
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 2px; /* Dãn chữ cho chuyên nghiệp */
+}
+
+.promo__title {
+    font-size: 56px; /* Font chữ lớn nhất */
+    font-weight: 900; /* Font dày nhất (Black) */
+    margin: 0;
+    line-height: 1.1; /* Giảm khoảng cách dòng cho title lớn */
+}
+
+/* NÚT BẤM KÊU GỌI HÀNH ĐỘNG */
+.promo__btn {
+    margin-top: 15px;
+    display: inline-block;
+    background-color: #ff8a00; /* Màu cam nổi bật */
+    color: #ffffff;
+    padding: 15px 40px;
+    border-radius: 50px; /* Bo góc tròn hoàn toàn */
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.promo__btn:hover {
+    background-color: #ffffff;
+    color: #1c1717; /* Đổi màu khi hover */
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+
+/* ========================================= */
+/* --- SECTION FOOTER (CHÂN TRANG) --- */
+/* ========================================= */
+
+.footer {
+    background-color: #1a3d1d; /* Màu xanh lá đậm chuẩn hình */
+    color: #ffffff;
+    padding: 60px 0 40px 0;
+    font-family: 'Arial', sans-serif;
+}
+
+/* 1. PHẦN THANH TOÁN (CĂN PHẢI) */
+.footer__payment {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Đẩy toàn bộ sang phải */
+    margin-bottom: 50px;
+}
+
+.payment__title {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.payment__icons {
+    display: flex;
+    gap: 100px;
+}
+
+.payment__icons img {
+    height: 100px; /* Khống chế chiều cao icon thanh toán */
+    width: auto;
+    background-color: #fff;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+/* 2. PHẦN THÔNG TIN CHÍNH (DÀN TRẢI 2 BÊN) */
+.footer__main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; /* Căn các khối nằm sát đáy */
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Dòng kẻ mờ ngăn cách */
+    padding-top: 30px;
+}
+
+/* KHỐI THÔNG TIN BÊN TRÁI */
+.footer__info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.info__bct img {
+    width: 200px; /* Kích thước logo Bộ Công Thương */
+    height: auto;
+}
+
+.info__company {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.info__tax {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.7); /* Chữ nhỏ và hơi mờ */
+    text-transform: uppercase;
+}
+
+/* KHỐI MẠNG XÃ HỘI BÊN PHẢI */
+.footer__social {
+    display: flex;
+    gap: 20px;
+}
+
+.footer__social img {
+    width: 50px; /* Kích thước icon MXH */
+    height: 50px;
+    transition: transform 0.3s ease;
+}
+
+.footer__social a:hover img {
+    transform: translateY(-5px) scale(1.1);
+    filter: brightness(1.2);
+}
